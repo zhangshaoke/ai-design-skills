@@ -11,6 +11,7 @@ Each skill is a self-contained folder. Install the ones you need.
 | Skill | What it does |
 |---|---|
 | [`landing-page-design`](./skills/landing-page-design/SKILL.md) | Builds a landing page from scratch — intake questions, page structure, conversion copy, plus a full visual system (type, spacing, radius, motion) |
+| [`site-video`](./skills/site-video/SKILL.md) | Turns a website URL into a 30-second landscape showcase video for Douyin — finds the site's key features, writes the script, captures pages, then composes shots (scrolls, carousels, spotlights, live demos) with randomized transitions, voiceover and word-synced subtitles. Written in Chinese; ships with Node/Playwright scripts |
 
 More on the way. [Upgrading an existing site instead of building new?](https://github.com/elayadesign/redesign-skill) That one lives in its own repo since it predates this collection.
 

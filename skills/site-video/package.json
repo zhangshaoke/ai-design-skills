@@ -1,0 +1,19 @@
+{
+  "name": "daily-site-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "playwright install chromium && python3 -m venv .venv && .venv/bin/pip install -q edge-tts",
+    "inspect": "node src/inspect.mjs",
+    "render": "node src/render.mjs"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "ffmpeg-static"
+    ]
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0",
+    "playwright": "^1.65.1"
+  }
+}
