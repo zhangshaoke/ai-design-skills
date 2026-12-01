@@ -1,0 +1,285 @@
+{
+  "name": "桌游合集",
+  "url": "https://game.hullqin.cn/",
+  "day": 60,
+  "voice": "zh-CN-YunjianNeural",
+  "logoSelector": "h1 img",
+  "hideText": [
+    "设置",
+    "桌游列表",
+    "返回主页",
+    "回到主页",
+    "公告"
+  ],
+  "title": "第60期｜这是一个能让桌游店老板集体失眠的网站。朋友聚会不知道玩啥，赶紧收藏！",
+  "hashtags": [
+    "网站推荐",
+    "宝藏网站",
+    "桌游",
+    "聚会游戏",
+    "象棋"
+  ],
+  "segments": [
+    {
+      "text": "这是一个能让桌游店老板集体失眠的网站，",
+      "shots": [
+        {
+          "type": "scroll",
+          "y": 900
+        }
+      ]
+    },
+    {
+      "text": "每天认识一个宝藏网站，第60期，",
+      "card": "series"
+    },
+    {
+      "text": "今天要分享的是",
+      "card": "name"
+    },
+    {
+      "text": "它里面攒了四十多款小游戏，斗地主、五子棋、狼人杀、谁是卧底，种类特别全。",
+      "shots": [
+        {
+          "type": "scroll",
+          "from": 0,
+          "y": 1100
+        },
+        {
+          "at": "斗地主",
+          "type": "spotlight",
+          "items": [
+            {
+              "say": "斗地主",
+              "url": "https://game.hullqin.cn/ddz",
+              "selector": "h1",
+              "pad": 14
+            },
+            {
+              "say": "五子棋",
+              "url": "https://game.hullqin.cn/wzq",
+              "selector": "h1",
+              "pad": 14
+            },
+            {
+              "say": "狼人杀",
+              "url": "https://game.hullqin.cn/lrs",
+              "selector": "h1",
+              "pad": 14
+            },
+            {
+              "say": "谁是卧底",
+              "url": "https://game.hullqin.cn/sswd",
+              "selector": "h1",
+              "pad": 14
+            }
+          ],
+          "labels": false
+        },
+        {
+          "at": "种类特别全",
+          "type": "gallery",
+          "url": "https://game.hullqin.cn/",
+          "selector": "a[href^=\"/\"]",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "text": "选中想玩的项目，就能查看详细玩法说明，",
+      "shots": [
+        {
+          "type": "demo",
+          "url": "https://game.hullqin.cn/",
+          "actions": [
+            {
+              "type": "click",
+              "selector": "a[href=\"/sswd\"]"
+            },
+            {
+              "type": "wait",
+              "ms": 400
+            },
+            {
+              "type": "hover",
+              "selector": "text=查看规则"
+            }
+          ],
+          "camera": {
+            "x": 0.5,
+            "y": 0.12,
+            "scale": 1.7
+          }
+        }
+      ]
+    },
+    {
+      "text": "建好房间、设置人数，",
+      "shots": [
+        {
+          "type": "demo",
+          "actions": [
+            {
+              "type": "click",
+              "selector": "text=创建房间"
+            },
+            {
+              "type": "wait",
+              "ms": 400
+            },
+            {
+              "type": "click",
+              "selector": "text=\"加入\""
+            },
+            {
+              "type": "wait",
+              "ms": 400
+            },
+            {
+              "type": "click",
+              "selector": "label:has-text(\"8人\")"
+            }
+          ],
+          "camera": {
+            "x": 0.5,
+            "y": 0.45,
+            "scale": 1.25
+          }
+        }
+      ]
+    },
+    {
+      "text": "把房间号发给朋友，大家就能一起加入。",
+      "shots": [
+        {
+          "type": "demo",
+          "actions": [
+            {
+              "type": "hover",
+              "selector": "text=房间号"
+            },
+            {
+              "type": "wait",
+              "ms": 700
+            },
+            {
+              "type": "hover",
+              "selector": "text=邀请好友"
+            }
+          ],
+          "camera": {
+            "x": 0.5,
+            "y": 0.05,
+            "scale": 1.6
+          }
+        }
+      ]
+    },
+    {
+      "text": "最舒服的是手机、平板都能直接玩，全程免费。",
+      "shots": [
+        {
+          "type": "demo",
+          "url": "https://game.hullqin.cn/xq?p",
+          "prepare": [
+            {
+              "type": "zoom",
+              "value": 0.58
+            },
+            {
+              "type": "scroll",
+              "y": 40
+            }
+          ],
+          "actions": [
+            {
+              "type": "clickIn",
+              "selector": "#svg",
+              "fx": 0.8259,
+              "fy": 0.745
+            },
+            {
+              "type": "clickIn",
+              "selector": "#svg",
+              "fx": 0.5,
+              "fy": 0.745
+            },
+            {
+              "type": "clickIn",
+              "selector": "#svg",
+              "fx": 0.8259,
+              "fy": 0.059
+            },
+            {
+              "type": "clickIn",
+              "selector": "#svg",
+              "fx": 0.7173,
+              "fy": 0.255
+            }
+          ]
+        },
+        {
+          "at": "全程免费",
+          "type": "demo",
+          "url": "https://game.hullqin.cn/wzq?p",
+          "prepare": [
+            {
+              "type": "zoom",
+              "value": 0.54
+            },
+            {
+              "type": "scroll",
+              "y": 90
+            }
+          ],
+          "actions": [
+            {
+              "type": "clickIn",
+              "selector": "#svg",
+              "fx": 0.5,
+              "fy": 0.5
+            },
+            {
+              "type": "clickIn",
+              "selector": "#svg",
+              "fx": 0.5625,
+              "fy": 0.5
+            },
+            {
+              "type": "clickIn",
+              "selector": "#svg",
+              "fx": 0.5,
+              "fy": 0.4375
+            },
+            {
+              "type": "clickIn",
+              "selector": "#svg",
+              "fx": 0.5625,
+              "fy": 0.4375
+            },
+            {
+              "type": "clickIn",
+              "selector": "#svg",
+              "fx": 0.5,
+              "fy": 0.375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "朋友聚会不知道玩啥，赶紧收藏！",
+      "shots": [
+        {
+          "type": "gallery",
+          "url": "https://game.hullqin.cn/",
+          "selector": "a[href^=\"/\"]",
+          "count": 14,
+          "style": "ring"
+        }
+      ]
+    }
+  ],
+  "viewportWidth": 840,
+  "seed": 956476
+}
